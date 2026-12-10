@@ -1,6 +1,8 @@
 # RS Progressbar Studio
 
-<a href="https://reality-sucks-rp-webstore.tebex.io/package/7667590"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/77c4b63355f6f0a2fea03ca8c9504cef74cf9b3c.png" width="100%" alt="RS Progressbar Studio – 10 immersive frames"></a>
+**Latest packaged release:** [4.4.18](https://github.com/RealitySucksRP/rsgta-progressbar/releases/latest/download/progressbar.zip)
+
+<a href="https://reality-sucks-rp-webstore.tebex.io/package/7667590"><img src="docs/images/rs-release-cover.webp" width="100%" alt="RS Progressbar Studio – 10 immersive frames"></a>
 
 **Free | Full source | FiveM Legacy and Enhanced | Qbox, QBCore, ESX and Standalone**
 
@@ -8,7 +10,7 @@ A customizable FiveM progress interface with ten device-inspired frames, animate
 
 [Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7667590) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
-> **Version:** 4.4.17. The GitHub source matches the supplied Studio package.
+> **Repository source version:** 4.4.17.
 
 ## Frame Studio
 
