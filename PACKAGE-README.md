@@ -1,4 +1,4 @@
-# RS Progressbar Studio 4.4.16
+# RS Progressbar Studio 4.4.18
 
 **Full source | GPL-3.0-only | FiveM**
 
@@ -25,9 +25,9 @@ The progressbar does not own jobs, money, inventory or framework state. It only 
 
 ## Features
 
-The original field-terminal frame uses a foreground bezel that masks the lower live display.
+RS Nexus is an original dual-display console with foreground bezels that contain both live displays. It replaces a retired frame; saved selections for unavailable frames fall back to the configured default. Select RS Nexus in Frame Studio (F5) to use the new console. Editable vector artwork is included in `docs/rsnexus-artwork.svg`.
 
-- Pip-Boi 420 case artwork with a live, screen-contained CRT interface
+- RS Nexus custom graphite chassis with dual screen-contained live progress displays
 - Single-stage and multi-stage actions
 - Lua-authoritative completion safety
 - QBCore/Qbox compatible callbacks
@@ -197,7 +197,7 @@ Restart the resource after adding images so FiveM can package them for clients.
 On a vehicle-related progress action (hotwire, lockpick, car key search, repair,
 vehicle search), the client checks the supplied target vehicle or the nearest
 vehicle within 5 meters, finds its **registered model spawn name**, and sends
-that safe model key to the Pip-Boi NUI. The NUI tries the configured image
+that safe model key to the progress interface NUI. The NUI tries the configured image
 extensions. With no match, the UI displays a message, **not a silhouette**.
 
 If the image filename differs from the spawn code, set an alias in
@@ -223,7 +223,7 @@ Customize radius, extensions and aliases via `Config.vehicleImages`.
 
 ## Server-owner configuration
 
-`lua/config.lua` controls `Config.ui.scale` (0.60–1.25), `Config.ui.bottomOffset`, the default CRT color theme, and cancel key. The hardware shell, header, live text and telemetry always scale together inside the original screen. At the start of a task, the UI automatically clamps to the available display size.
+`lua/config.lua` controls `Config.ui.scale` (0.60–1.25), `Config.ui.bottomOffset`, the default display color theme, and cancel key. The hardware shell, header, live text and telemetry always scale together inside the display. At the start of a task, the UI automatically clamps to the available display size.
 
 ## Server-owner notes
 
@@ -256,7 +256,7 @@ The GPL license permits use, modification and redistribution, including for a fe
 
 ## Universal live image assets
 
-The Pip-Boi can now resolve **item, tool, vehicle, and category images**.
+The progress interface can now resolve **item, tool, vehicle, and category images**.
 Use any combination of these task fields when calling the progressbar:
 
 ```lua
@@ -279,7 +279,7 @@ progressbar/html/assets/categories/
 ```
 
 Resolution order is explicit asset override → item/tool image → vehicle image → category fallback → text fallback.
-If no matching image exists, the Pip-Boi shows a clean fallback message instead of a broken image.
+If no matching image exists, the progress interface shows a clean fallback message instead of a broken image.
 
 
 ## Built-in smart presets

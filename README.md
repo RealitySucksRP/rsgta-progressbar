@@ -10,7 +10,7 @@ A customizable FiveM progress interface with ten device-inspired frames, animate
 
 [Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7667590) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
-> **Repository source version:** 4.4.17.
+> **Repository source version:** 4.4.18.
 
 ## Frame Studio
 
@@ -57,4 +57,6 @@ Run `rsprogressdiag` from client F8 to check the installed version and provider 
 
 ## License
 
-GPL-3.0-only, derived in part from swkeep/keep-progressbar. See [license](LICENSE.md), [COPYING](COPYING) and [third-party notices](THIRD_PARTY_NOTICES.md). 
+GPL-3.0-only, derived in part from swkeep/keep-progressbar. See [license](LICENSE.md), [COPYING](COPYING) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+[Package documentation](PACKAGE-README.md)

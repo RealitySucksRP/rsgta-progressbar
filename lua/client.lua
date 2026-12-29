@@ -1266,7 +1266,7 @@ end
 -- duration authority never read or depend on the cosmetic preference.
 local STYLE_KVP = 'rs_progressbar_visuals_v1'
 local VALID_FRAMES = { streetglass = true, neonrunner = true, carbonracer = true,
-    tactical = true, arcade = true, pipboi420 = true, trackstrike = true, nightshift = true, streetcrew = true, violetsyndicate = true }
+    tactical = true, arcade = true, rsnexus = true, trackstrike = true, nightshift = true, streetcrew = true, violetsyndicate = true }
 local VALID_BARS = { auto = true, segmented = true, pulse = true, race = true,
     dots = true, liquid = true }
 local VALID_EFFECTS = { full = true, low = true, off = true }
@@ -1389,7 +1389,7 @@ RegisterCommand('rsprogressstyle', function(_, args)
     end
     local frame = tostring(args[1]):lower()
     if not VALID_FRAMES[frame] then
-        log('Frame must be streetglass, neonrunner, carbonracer, tactical, arcade, pipboi420, trackstrike, nightshift, streetcrew, violetsyndicate.')
+        log('Frame must be streetglass, neonrunner, carbonracer, tactical, arcade, rsnexus, trackstrike, nightshift, streetcrew, violetsyndicate.')
         return
     end
     local chosen = readStyle()

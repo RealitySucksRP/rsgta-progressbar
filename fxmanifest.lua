@@ -4,7 +4,7 @@ name 'RS Progressbar Studio'
 author 'RealitySucksRP / William Brito'
 description 'Universal multi-frame progress system for QBCore, Qbox, ESX, ox-style integrations, and standalone FiveM resources.'
 rs_field_terminal_progressbar 'yes'
-version '4.4.17'
+version '4.4.18'
 
 ui_page 'html/index.html'
 
@@ -20,7 +20,6 @@ server_script 'lua/server.lua'
 files {
     'html/index.html',
     'html/rs-uiscale.js',
-    'html/assets/pipboi-420-shell.webp',
     'html/assets/rs-logo.png',
     'html/assets/frames/*.webp',
     'html/assets/vehicles/*',

@@ -513,11 +513,11 @@
 
     state.windowConfig.label = sanitizeText(data.label, 'Progress');
     state.windowConfig.theme = sanitizeText(data.theme, 'theme-2');
-    const frames = ['streetglass', 'neonrunner', 'carbonracer', 'tactical', 'arcade', 'pipboi420', 'trackstrike', 'nightshift', 'streetcrew', 'violetsyndicate'];
+    const frames = ['streetglass', 'neonrunner', 'carbonracer', 'tactical', 'arcade', 'rsnexus', 'trackstrike', 'nightshift', 'streetcrew', 'violetsyndicate'];
     const bars = ['auto', 'segmented', 'pulse', 'race', 'dots', 'liquid'];
     state.windowConfig.frame = frames.includes(data.frame) ? data.frame : 'streetglass';
     const chosenBar = bars.includes(data.barStyle) ? data.barStyle : 'auto';
-    const autoBars = { streetglass: 'segmented', neonrunner: 'pulse', carbonracer: 'race', tactical: 'dots', arcade: 'liquid', pipboi420: 'segmented', trackstrike: 'race', nightshift: 'race', streetcrew: 'segmented', violetsyndicate: 'pulse' };
+    const autoBars = { streetglass: 'segmented', neonrunner: 'pulse', carbonracer: 'race', tactical: 'dots', arcade: 'liquid', rsnexus: 'segmented', trackstrike: 'race', nightshift: 'race', streetcrew: 'segmented', violetsyndicate: 'pulse' };
     state.windowConfig.barStyle = chosenBar === 'auto' ? autoBars[state.windowConfig.frame] : chosenBar;
     state.windowConfig.position = sanitizeText(data.position, 'center-bottom');
     state.windowConfig.uiScale = data.uiScale;
@@ -554,7 +554,7 @@
     wrapper.dataset.frame = state.windowConfig.frame;
     wrapper.dataset.bar = state.windowConfig.barStyle;
     const brand = document.getElementById('terminalBrand');
-    if (brand) brand.textContent = state.windowConfig.frame === 'pipboi420' ? 'PIP-BOI 420' : 'RS LIVE PROGRESS';
+    if (brand) brand.textContent = state.windowConfig.frame === 'rsnexus' ? 'RS NEXUS' : 'RS LIVE PROGRESS';
     wrapper.dataset.position = state.windowConfig.position || 'center-bottom';
 
     fitDevice();

@@ -1,9 +1,9 @@
 {
   "archive": "progressbar.zip",
-  "sha256": "665b1a2f9306222a8c4fc7cf255b5bc290e7357369584fffbe5bcc52d8980fc2",
+  "sha256": "7934acb9fea4a08ac9becdacddaaec083f337358fc35f16f9bee1b0c05c724d9",
   "resourceFolder": "progressbar",
-  "manifestVersion": "4.3.0",
+  "manifestVersion": "4.4.18",
   "importedOn": "2026-10-14",
-  "sourceFiles": 22,
+  "sourceFiles": 1068,
   "tebex": "https://reality-sucks-rp-webstore.tebex.io/package/7667590"
 }

@@ -8,7 +8,7 @@ Config.devMode = false
 Config.theme = 'default'
 Config.locale = 'en'
 
--- Ten player-selectable full-frame designs, including Pip-Boi 420.
+-- Ten player-selectable full-frame designs, including RS Nexus.
 -- Colors: default/theme-0 lime, theme-1 amber, theme-2 cyan,
 -- theme-3 crimson, theme-4 violet, theme-5 electric blue, theme-6 rose.
 Config.style = {
@@ -63,7 +63,7 @@ Config.vehicleImages = {
     aliases = {},
 }
 
--- Generic Pip-Boi live-image support. The UI can show item, tool, vehicle, or
+-- Generic progress interface live-image support. The UI can show item, tool, vehicle, or
 -- category images depending on what the caller passes. Drop your images into the
 -- matching html/assets folder and use lowercase filenames without spaces.
 Config.assetImages = {

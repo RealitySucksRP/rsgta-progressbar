@@ -107,9 +107,9 @@ The resource owns a watchdog and cleanup path. Capture the F8 output from `rspro
 
 First verify the server is on a current artifact. FiveM Enhanced had a `provide` / `GetResourceState` regression that was fixed in the August 2026 Enhanced patches. On an older affected artifact, update the artifact. As a temporary compatibility workaround, starting `progressbar` before `es_extended` also ensures the provider is present before ESX caches addon availability.
 
-## Original field-terminal display fit
+## RS Nexus display fit
 
-The original case image is stored at `html/assets/pipboi-420-shell.webp`. Do not remove it, since the CRT glass is intentionally transparent and the dynamic HTML screen sits behind the cutout. The complete frame and its live menu scale as one unit. Set `Config.ui.scale` (0.60 to 1.25) or `Config.ui.bottomOffset` if you want a smaller display or more clearance from other HUD elements. No separate image dependency is required.
+The RS Nexus case image is stored at `html/assets/frames/rsnexus.webp`. Do not remove it, since both LCD apertures are intentionally transparent and the dynamic HTML screen sits behind the cutout. The complete frame and its live menu scale as one unit. Set `Config.ui.scale` (0.60 to 1.25) or `Config.ui.bottomOffset` if you want a smaller display or more clearance from other HUD elements. No separate image dependency is required.
 
 
 ## Built-in smart presets

@@ -12,10 +12,10 @@
   const dockTime = document.getElementById('previewDockTime');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const duration = 6000;
-  const names = { streetglass:'STREET GLASS', neonrunner:'NEON RUNNER', carbonracer:'CARBON RACER', tactical:'TACTICAL GRID', arcade:'ARCADE CHROME',pipboi420:'PIP-BOI 420',trackstrike:'TRACK STRIKE',nightshift:'NIGHT SHIFT',streetcrew:'STREET CREW',violetsyndicate:'VIOLET SYNDICATE' };
+  const names = { streetglass:'STREET GLASS', neonrunner:'NEON RUNNER', carbonracer:'CARBON RACER', tactical:'TACTICAL GRID', arcade:'ARCADE CHROME',rsnexus:'RS NEXUS',trackstrike:'TRACK STRIKE',nightshift:'NIGHT SHIFT',streetcrew:'STREET CREW',violetsyndicate:'VIOLET SYNDICATE' };
   const validThemes = new Set(['default', 'theme-0', 'theme-1', 'theme-2', 'theme-3', 'theme-4', 'theme-5', 'theme-6']);
   const validBars = new Set(['auto', 'segmented', 'pulse', 'race', 'dots', 'liquid']);
-  const auto = {streetglass:'segmented',neonrunner:'pulse',carbonracer:'race',tactical:'dots',arcade:'liquid',pipboi420:'segmented',trackstrike:'race',nightshift:'race',streetcrew:'segmented',violetsyndicate:'pulse'};
+  const auto = {streetglass:'segmented',neonrunner:'pulse',carbonracer:'race',tactical:'dots',arcade:'liquid',rsnexus:'segmented',trackstrike:'race',nightshift:'race',streetcrew:'segmented',violetsyndicate:'pulse'};
   const validEffects = new Set(['full', 'low', 'off']);
   const defaults = { frame: 'streetglass', theme: 'theme-2', bar: 'auto', effects: 'full' };
   let selection = { ...defaults };

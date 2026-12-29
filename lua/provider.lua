@@ -572,7 +572,7 @@ local function printDiagnostics()
         :format(version, RESOURCE_NAME, framework, resource, oxState, tostring(Progress.is_nui_ready), tostring(Progress:IsActive())))
 
     local duplicates = {}
-    for _, name in ipairs({ 'qb-progressbar', 'esx_progressbar', 'rspipboi-progressbar', 'rsfield-progressbar', 'keep-progressbar' }) do
+    for _, name in ipairs({ 'qb-progressbar', 'esx_progressbar', 'rsfield-progressbar', 'keep-progressbar' }) do
         if name ~= RESOURCE_NAME and actualResourceExists(name) then
             local state = GetResourceState(name)
             if state == 'started' or state == 'starting' then duplicates[#duplicates + 1] = name .. ':' .. state end

@@ -1,7 +1,7 @@
 # License — RS Progressbar Studio
 
 **SPDX-License-Identifier:** `GPL-3.0-only`  
-**Release:** 4.4.16  
+**Release:** 4.4.18  
 **Copyright:** © 2026 William Brito / RealitySucksRP for original modifications
 
 RS Progressbar Studio (formerly RS Field Terminal Progressbar) is a modified work based in part on `swkeep/keep-progressbar`, which is distributed under the GNU General Public License version 3.
