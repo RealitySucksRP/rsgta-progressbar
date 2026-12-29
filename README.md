@@ -8,7 +8,7 @@
 
 A customizable FiveM progress interface with ten device-inspired frames, animated progress effects, a live customization studio and action-specific imagery. Built for roleplay, survival and standalone servers.
 
-[Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7667590) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
+[Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7667590) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucks_Scripts) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
 > **Repository source version:** 4.4.18.
 
